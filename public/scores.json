@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T11:46:27.770Z",
+  "updated": "2026-11-28T20:03:25.676Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": null,
-        "count": null,
+        "score": "8,0",
+        "count": "643",
         "reviewText": null,
         "reviewDate": null
       },
