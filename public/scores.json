@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T17:53:01.429Z",
+  "updated": "2026-11-30T00:17:22.013Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": "8,0",
-        "count": "643",
+        "score": null,
+        "count": null,
         "reviewText": null,
         "reviewDate": null
       },
@@ -44,15 +44,15 @@
     "hogekempen": {
       "booking": {
         "score": "8,3",
-        "count": "1032",
+        "count": "1033",
         "reviewText": null,
         "reviewDate": null
       },
       "zoover": {
         "score": "8,8",
-        "count": "147",
-        "reviewText": "Rustige midweek gehad in de Wellness woning. Fijne woning, genoeg te doen in de omgeving en een prachtig park.",
-        "reviewDate": "5 november 2026"
+        "count": "150",
+        "reviewText": "Wie denkt dat je ver moet reizen voor een vakantiegevoel, heeft het mis. EuroParcs De Hoge Kempen ligt verrassend centraal en toch midden in het groen. In de omgeving is ontzettend veel te ontdekke…",
+        "reviewDate": "29 november 2026"
       },
       "special": {
         "score": "8,0",
