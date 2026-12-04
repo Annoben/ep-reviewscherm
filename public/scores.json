@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:27:31.553Z",
+  "updated": "2026-12-04T08:38:24.466Z",
   "parks": {
     "maasduinen": {
       "booking": {
@@ -24,7 +24,7 @@
     "poortvanmaastricht": {
       "booking": {
         "score": "8,1",
-        "count": "345",
+        "count": "347",
         "reviewText": null,
         "reviewDate": null
       },
@@ -44,7 +44,7 @@
     "hogekempen": {
       "booking": {
         "score": "8,3",
-        "count": "1033",
+        "count": "1035",
         "reviewText": null,
         "reviewDate": null
       },
@@ -84,7 +84,7 @@
     "limburg": {
       "booking": {
         "score": "8,2",
-        "count": "694",
+        "count": "695",
         "reviewText": null,
         "reviewDate": null
       },
@@ -96,7 +96,7 @@
       },
       "special": {
         "score": "7,8",
-        "count": "379",
+        "count": "404",
         "reviewText": "Niks was teveel, personeel was erg vriendelijk.",
         "reviewDate": "30 november 2026"
       }
