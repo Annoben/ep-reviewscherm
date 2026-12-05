@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:05:23.256Z",
+  "updated": "2026-12-05T18:00:17.973Z",
   "parks": {
     "maasduinen": {
       "booking": {
@@ -44,7 +44,7 @@
     "hogekempen": {
       "booking": {
         "score": "8,3",
-        "count": "1036",
+        "count": "1037",
         "reviewText": null,
         "reviewDate": null
       },
@@ -64,7 +64,7 @@
     "kraaijenbergseplassen": {
       "booking": {
         "score": "7,9",
-        "count": "589",
+        "count": "590",
         "reviewText": null,
         "reviewDate": null
       },
