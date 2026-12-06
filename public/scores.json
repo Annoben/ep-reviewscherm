@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T07:34:55.998Z",
+  "updated": "2026-12-06T17:10:38.692Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": "8,0",
-        "count": "641",
+        "score": null,
+        "count": null,
         "reviewText": null,
         "reviewDate": null
       },
@@ -24,7 +24,7 @@
     "poortvanmaastricht": {
       "booking": {
         "score": "8,1",
-        "count": "346",
+        "count": "347",
         "reviewText": null,
         "reviewDate": null
       },
