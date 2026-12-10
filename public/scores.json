@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:00:12.493Z",
+  "updated": "2026-12-10T09:39:23.828Z",
   "parks": {
     "maasduinen": {
       "booking": {
@@ -24,7 +24,7 @@
     "poortvanmaastricht": {
       "booking": {
         "score": "8,2",
-        "count": "350",
+        "count": "349",
         "reviewText": null,
         "reviewDate": null
       },
@@ -164,7 +164,7 @@
     "gulperberg": {
       "booking": {
         "score": "8,3",
-        "count": "587",
+        "count": "584",
         "reviewText": null,
         "reviewDate": null
       },
