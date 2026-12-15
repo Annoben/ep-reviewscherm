@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T07:55:07.714Z",
+  "updated": "2026-12-15T05:09:10.427Z",
   "parks": {
     "maasduinen": {
       "booking": {
         "score": "8,0",
-        "count": "641",
+        "count": "643",
         "reviewText": null,
         "reviewDate": null
       },
@@ -24,7 +24,7 @@
     "poortvanmaastricht": {
       "booking": {
         "score": "8,2",
-        "count": "347",
+        "count": "346",
         "reviewText": null,
         "reviewDate": null
       },
@@ -44,7 +44,7 @@
     "hogekempen": {
       "booking": {
         "score": "8,4",
-        "count": "1042",
+        "count": "1043",
         "reviewText": null,
         "reviewDate": null
       },
@@ -64,15 +64,15 @@
     "kraaijenbergseplassen": {
       "booking": {
         "score": "7,9",
-        "count": "589",
+        "count": "590",
         "reviewText": null,
         "reviewDate": null
       },
       "zoover": {
-        "score": "8,5",
-        "count": "24",
-        "reviewText": "Het was een prettig vakantiepark. Het huisje is lekker ruim. Het enige jammere is dat het alleen omrijden is om naar de snelweg te gaan.",
-        "reviewDate": "30 oktober 2026"
+        "score": "8,6",
+        "count": "25",
+        "reviewText": "Rust en ruimte. Genoten van de stilte alleen vervelend dat buren Roemenen waren die in de vroege ochtend om 06.00u vertrokken en nogal luidruchtig waren. Ramen waren aan een wasbeurt toe. Een trekk…",
+        "reviewDate": "14 december 2026"
       },
       "special": {
         "score": "7,8",
@@ -84,7 +84,7 @@
     "limburg": {
       "booking": {
         "score": "8,2",
-        "count": "695",
+        "count": "696",
         "reviewText": null,
         "reviewDate": null
       },
@@ -164,7 +164,7 @@
     "gulperberg": {
       "booking": {
         "score": "8,3",
-        "count": "581",
+        "count": "580",
         "reviewText": null,
         "reviewDate": null
       },
