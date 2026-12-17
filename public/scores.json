@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T09:52:05.678Z",
+  "updated": "2026-12-17T16:36:10.355Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": null,
-        "count": null,
+        "score": "8,0",
+        "count": "643",
         "reviewText": null,
         "reviewDate": null
       },
@@ -50,9 +50,9 @@
       },
       "zoover": {
         "score": "8,9",
-        "count": "151",
-        "reviewText": "Leuk en gezellig, bosrijk park in een prachtige omgeving. Er is in de buurt heel wat te beleven en te ontdekken. Een ideale plek om tot rust te komen en te genieten van de natuur.",
-        "reviewDate": "3 december 2026"
+        "count": "152",
+        "reviewText": "Prima locatie we komen zeker terug",
+        "reviewDate": "17 december 2026"
       },
       "special": {
         "score": "7,9",
