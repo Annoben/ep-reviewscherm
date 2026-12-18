@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T13:54:01.618Z",
+  "updated": "2026-12-18T18:56:05.735Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": "8,0",
-        "count": "643",
+        "score": null,
+        "count": null,
         "reviewText": null,
         "reviewDate": null
       },
@@ -44,7 +44,7 @@
     "hogekempen": {
       "booking": {
         "score": "8,4",
-        "count": "1044",
+        "count": "1045",
         "reviewText": null,
         "reviewDate": null
       },
