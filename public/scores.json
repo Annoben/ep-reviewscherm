@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:56:08.264Z",
+  "updated": "2026-12-19T14:11:44.429Z",
   "parks": {
     "maasduinen": {
       "booking": {
@@ -24,7 +24,7 @@
     "poortvanmaastricht": {
       "booking": {
         "score": "8,2",
-        "count": "344",
+        "count": "342",
         "reviewText": null,
         "reviewDate": null
       },
@@ -51,8 +51,8 @@
       "zoover": {
         "score": "8,9",
         "count": "152",
-        "reviewText": null,
-        "reviewDate": null
+        "reviewText": "Prima locatie we komen zeker terug",
+        "reviewDate": "17 december 2026"
       },
       "special": {
         "score": "7,9",
@@ -64,7 +64,7 @@
     "kraaijenbergseplassen": {
       "booking": {
         "score": "7,9",
-        "count": "590",
+        "count": "591",
         "reviewText": null,
         "reviewDate": null
       },
