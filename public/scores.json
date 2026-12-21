@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T02:06:33.109Z",
+  "updated": "2026-12-21T08:55:51.857Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": "8,0",
-        "count": "644",
+        "score": null,
+        "count": null,
         "reviewText": null,
         "reviewDate": null
       },
@@ -164,7 +164,7 @@
     "gulperberg": {
       "booking": {
         "score": "8,3",
-        "count": "576",
+        "count": "578",
         "reviewText": null,
         "reviewDate": null
       },
