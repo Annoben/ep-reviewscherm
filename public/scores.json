@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T22:56:16.781Z",
+  "updated": "2026-12-25T03:08:23.519Z",
   "parks": {
     "maasduinen": {
       "booking": {
-        "score": "8,0",
-        "count": "646",
+        "score": null,
+        "count": null,
         "reviewText": null,
         "reviewDate": null
       },
@@ -84,7 +84,7 @@
     "limburg": {
       "booking": {
         "score": "8,2",
-        "count": "694",
+        "count": "693",
         "reviewText": null,
         "reviewDate": null
       },
